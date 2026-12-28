@@ -1,0 +1,12 @@
+{
+  "name": "endwavestudio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Endwave Content Studio, Partner Promo and Partnership Generator (static HTML)",
+  "scripts": {
+    "start": "serve -l tcp://0.0.0.0:${PORT:-3000} ."
+  },
+  "dependencies": {
+    "serve": "14.2.4"
+  }
+}
